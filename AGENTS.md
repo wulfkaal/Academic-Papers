@@ -85,3 +85,5 @@ investment funds · digital asset classification · smart contract governance.
 ## Contact
 
 wulf@wulfkaal.com
+
+When the documentation and existing code disagree, follow the code's conventions, and in your final reply, list all the inconsistencies you found.
